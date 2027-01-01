@@ -5,7 +5,7 @@
 
 #define LICENSE_TEXT                                                           \
   "teensytoany: hardware debugger based on the Teensy platform\n"              \
-  "Copyright (C) 2019-2023  Ramona Optics, Inc.\n"                                  \
+  "Copyright (C) 2019-2027  Ramona Optics, Inc.\n"                                  \
   "\n"                                                                         \
   "This program is free software: you can redistribute it and/or modify\n"     \
   "it under the terms of the GNU General Public License as published by\n"     \
